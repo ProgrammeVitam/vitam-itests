@@ -1,0 +1,30 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        { "$in": { "#operations": [ "Named-Operation-Id<IngestOperationId>" ] } },
+        { "$match": { "Title": "monSIP" } }
+      ]
+    }
+  ],
+  "$action": [
+    {
+      "$set": {
+        "Segments": [
+          {
+            "SegmentsTitle": "Chapitrage invalide",
+            "Segment": [
+              {
+                "SegmentTitle": "",
+                "StartTime": "00:00:00",
+                "EndTime": "00:01:00"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "$threshold": 10000
+}
