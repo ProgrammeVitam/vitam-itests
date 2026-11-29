@@ -1,0 +1,240 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        {
+          "$in": {
+            "#operations": [
+              "Operation-Id"
+            ]
+          }
+        },
+        {
+          "$subobject": {
+            "#qualifiers.versions": {
+              "$and": [
+                {
+                  "$eq": {
+                    "#qualifiers.versions.DataObjectVersion": "BinaryMaster_1"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatCode": "mov,mp4,m4a,3gp,3g2,mj2"
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatName": "QuickTime"
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatLongName": "QuickTime container"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Duration": "PT1H30M"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.BitRate": 2500000
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.StreamNumber": "0"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.ShortName": "Piste vidéo principale"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.Format.FormatCode": "h264"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.Duration": "PT1H30M"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.BitRateMode": "VBR"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.BitRate": 2300000
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.PixelWidth": 1920
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.PixelHeight": 1080
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.DisplayAspectRatio": "16:9"
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.FrameRate": "25"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.ColorSpace": "YUV"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.BitDepth": 8
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.ScanType": "Progressive"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.CompressionMode": "Lossy"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.StreamNumber": "1"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.Format.FormatCode": "aac"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.Channels": 2
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.SamplingRate": "48000"
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.StreamLanguage": "fra"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "$subobject": {
+            "#qualifiers.versions": {
+              "$and": [
+                {
+                  "$eq": {
+                    "#qualifiers.versions.DataObjectVersion": "Dissemination_1"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.ContainerInfo.Format.FormatCode": "mp3"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.ContainerInfo.Duration": "PT45M"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.StreamNumber": "0"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.ShortName": "Commentaire audio"
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.Format.FormatName": "MP3"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.BitRateMode": "CBR"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.BitRate": 192000
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.Channels": 1
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.SamplingRate": "44100"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.BitDepth": 16
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.CompressionMode": "Lossy"
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.StreamLanguage": "eng"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "$subobject": {
+            "#qualifiers.versions": {
+              "$and": [
+                {
+                  "$eq": {
+                    "#qualifiers.versions.DataObjectVersion": "PhysicalMaster_1"
+                  }
+                },
+                {
+                  "$exists": "#qualifiers.versions.OtherMetadata.Support"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}

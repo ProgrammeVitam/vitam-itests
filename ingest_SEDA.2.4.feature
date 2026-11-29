@@ -20,10 +20,13 @@ Fonctionnalité: SEDA 2.4
     Et le fichier ATR contient la valeur fr:gouv:culture:archivesdefrance:seda:v2.4
     Quand je recherche le JCV du groupe d'objet de l'unité archivistique dont le titre est monSIP
     Alors les statuts des événements LFC.OG_METADATA_INDEXATION est OK
-    Quand j'utilise le fichier de requête suivant data/queries/select_seda2.3_fields.json
+    Quand j'utilise le fichier de requête suivant data/queries/select_seda2.4_fields.json
     Et je recherche les unités archivistiques
     Alors le nombre de résultat est 1
     Alors tous les résultats contiennent la propriété "#sedaVersion" dont la valeur est "2.4"
+    Quand j'utilise le fichier de requête suivant data/queries/select_seda2.4_object_group_fields.json
+    Et je recherche les groupes d'objets
+    Alors le nombre de résultat est 1
     Quand j'utilise le fichier de requête suivant data/queries/select_logbook_operation_by_id.json
     Et je recherche les journaux d'opération
     Alors les metadonnées sont
@@ -70,6 +73,9 @@ Fonctionnalité: SEDA 2.4
     Quand je télécharge son fichier ATR
     Alors l'état final du fichier ATR est OK
     Et le fichier ATR contient la valeur fr:gouv:culture:archivesdefrance:seda:v2.4
+    Quand j'utilise le fichier de requête suivant data/queries/select_seda2.4_new_fields.json
+    Et je recherche les unités archivistiques
+    Alors le nombre de résultat est 1
     Quand je receptionne l'ATR du versement d'un transfert
     Et je recherche le journal des opérations
     Alors le statut final du journal des opérations est OK

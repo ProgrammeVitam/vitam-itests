@@ -1085,6 +1085,365 @@
     ]
   },
   {
+    "Identifier": "CreditLine",
+    "SedaField": "CreditLine",
+    "Description": "Mapping : unit-es-mapping.json. Mention de droit d'auteur notamment utilisée pour les fichiers audiovisuels (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "MEDIUM",
+    "Origin": "INTERNAL",
+    "ShortName": "Mention conseillée",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "ReadingDuration",
+    "SedaField": "ReadingDuration",
+    "Description": "Mapping : unit-es-mapping.json. Durée, exprimée en texte libre, d'un fichier ou d'un segment audiovisuel (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Durée",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "SegmentsTitle",
+    "SedaField": "SegmentsTitle",
+    "Description": "Mapping : unit-es-mapping.json. Titre d'un ensemble de segments audiovisuels (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "MEDIUM",
+    "Origin": "INTERNAL",
+    "ShortName": "Titre",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "SegmentsDescription",
+    "SedaField": "SegmentsDescription",
+    "Description": "Mapping : unit-es-mapping.json. Description d'un ensemble de segments audiovisuels (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "LARGE",
+    "Origin": "INTERNAL",
+    "ShortName": "Description",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "SegmentTitle",
+    "SedaField": "SegmentTitle",
+    "Description": "Mapping : unit-es-mapping.json. Libellé d'un segment audiovisuel (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "MEDIUM",
+    "Origin": "INTERNAL",
+    "ShortName": "Titre",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "SegmentDescription",
+    "SedaField": "SegmentDescription",
+    "Description": "Mapping : unit-es-mapping.json. Description d'un segment audiovisuel (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "LARGE",
+    "Origin": "INTERNAL",
+    "ShortName": "Description",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "StartTime",
+    "SedaField": "StartTime",
+    "Description": "Mapping : unit-es-mapping.json. Code temporel de début d'un segment audiovisuel hh:mm:ss[.fff] (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Début",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "EndTime",
+    "SedaField": "EndTime",
+    "Description": "Mapping : unit-es-mapping.json. Code temporel de fin d'un segment audiovisuel hh:mm:ss[.fff] (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Fin",
+    "Collections": [
+      "Unit"
+    ]
+  },
+  {
+    "Identifier": "FormatCode",
+    "SedaField": "FormatCode",
+    "Description": "Mapping : og-es-mapping.json. Code du format audiovisuel (conteneur ou flux) (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Code",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "FormatName",
+    "SedaField": "FormatName",
+    "Description": "Mapping : og-es-mapping.json. Nom du format audiovisuel (conteneur ou flux) (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Nom",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "FormatLongName",
+    "SedaField": "FormatLongName",
+    "Description": "Mapping : og-es-mapping.json. Nom complet du format audiovisuel (conteneur ou flux) (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "MEDIUM",
+    "Origin": "INTERNAL",
+    "ShortName": "Nom complet",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "Duration",
+    "SedaField": "Duration",
+    "Description": "Mapping : og-es-mapping.json. Durée d'un conteneur ou d'un flux audiovisuel, au format xsd:duration (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Durée",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "BitRate",
+    "SedaField": "BitRate",
+    "Description": "Mapping : og-es-mapping.json. Débit binaire d'un conteneur ou d'un flux audiovisuel (SEDA 2.4)",
+    "Type": "LONG",
+    "TypeDetail": "LONG",
+    "Origin": "INTERNAL",
+    "ShortName": "Débit binaire",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "StreamNumber",
+    "SedaField": "StreamNumber",
+    "Description": "Mapping : og-es-mapping.json. Numéro d'un flux audio ou vidéo (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Numéro du flux",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "BitRateMode",
+    "SedaField": "BitRateMode",
+    "Description": "Mapping : og-es-mapping.json. Mode de débit binaire d'un flux audio ou vidéo (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Mode de débit binaire",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "Channels",
+    "SedaField": "Channels",
+    "Description": "Mapping : og-es-mapping.json. Nombre de canaux d'un flux audio (SEDA 2.4)",
+    "Type": "LONG",
+    "TypeDetail": "LONG",
+    "Origin": "INTERNAL",
+    "ShortName": "Nombre de canaux",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "SamplingRate",
+    "SedaField": "SamplingRate",
+    "Description": "Mapping : og-es-mapping.json. Fréquence d'échantillonnage d'un flux audio (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "MEDIUM",
+    "Origin": "INTERNAL",
+    "ShortName": "Fréquence d'échantillonnage",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "BitDepth",
+    "SedaField": "BitDepth",
+    "Description": "Mapping : og-es-mapping.json. Profondeur (en bits) d'un flux audio ou vidéo (SEDA 2.4)",
+    "Type": "LONG",
+    "TypeDetail": "LONG",
+    "Origin": "INTERNAL",
+    "ShortName": "Profondeur",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "CompressionMode",
+    "SedaField": "CompressionMode",
+    "Description": "Mapping : og-es-mapping.json. Mode de compression d'un flux audio ou vidéo (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Mode de compression",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "StreamLanguage",
+    "SedaField": "StreamLanguage",
+    "Description": "Mapping : og-es-mapping.json. Langue d'un flux audio ou vidéo (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Langue",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "PixelWidth",
+    "SedaField": "PixelWidth",
+    "Description": "Mapping : og-es-mapping.json. Largeur en pixels d'un flux vidéo (SEDA 2.4)",
+    "Type": "LONG",
+    "TypeDetail": "LONG",
+    "Origin": "INTERNAL",
+    "ShortName": "Largeur du format d'affichage",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "PixelHeight",
+    "SedaField": "PixelHeight",
+    "Description": "Mapping : og-es-mapping.json. Hauteur en pixels d'un flux vidéo (SEDA 2.4)",
+    "Type": "LONG",
+    "TypeDetail": "LONG",
+    "Origin": "INTERNAL",
+    "ShortName": "Hauteur du format d'affichage",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "PixelAspectRatio",
+    "SedaField": "PixelAspectRatio",
+    "Description": "Mapping : og-es-mapping.json. Rapport d'aspect des pixels d'un flux vidéo (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Ratio d'aspect d'affichage",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "DisplayAspectRatio",
+    "SedaField": "DisplayAspectRatio",
+    "Description": "Mapping : og-es-mapping.json. Rapport d'aspect d'affichage d'un flux vidéo (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Rapport d'aspect d'affichage",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "FrameRate",
+    "SedaField": "FrameRate",
+    "Description": "Mapping : og-es-mapping.json. Fréquence d'images d'un flux vidéo (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "MEDIUM",
+    "Origin": "INTERNAL",
+    "ShortName": "Fréquence d'images",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "ColorSpace",
+    "SedaField": "ColorSpace",
+    "Description": "Mapping : og-es-mapping.json. Espace colorimétrique d'un flux vidéo (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Espace colorimétrique",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "ChromaSubsampling",
+    "SedaField": "ChromaSubsampling",
+    "Description": "Mapping : og-es-mapping.json. Sous-échantillonnage de la chrominance d'un flux vidéo (SEDA 2.4)",
+    "Type": "TEXT",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Sous-échantillonnage de la chrominance",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
+    "Identifier": "ScanType",
+    "SedaField": "ScanType",
+    "Description": "Mapping : og-es-mapping.json. Type de balayage d'un flux vidéo (progressif, entrelacé...) (SEDA 2.4)",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "SHORT",
+    "Origin": "INTERNAL",
+    "ShortName": "Type de trame de l'image",
+    "Collections": [
+      "ObjectGroup"
+    ]
+  },
+  {
     "Identifier": "DataObjectProfile",
     "SedaField": "DataObjectProfile",
     "Description": "Mapping : og-es-mapping.json",
@@ -3327,7 +3686,7 @@
   {
     "Identifier": "ShortName",
     "ApiField": "ShortName",
-    "Description": "Mapping : ontology-es-mapping.json. Correspond au label, ou traduction d'un enregistrement de la base de données.",
+    "Description": "Mapping : ontology-es-mapping.json. Correspond au label, ou traduction d'un enregistrement de la base de données. Mapping : og-es-mapping.json. Intitulé d'un flux audio ou vidéo (SEDA 2.4).",
     "Type": "KEYWORD",
     "TypeDetail": "STRING",
     "StringSize": "MEDIUM",
@@ -3335,7 +3694,8 @@
     "ShortName": "Traduction",
     "Collections": [
       "Ontology",
-      "Schema"
+      "Schema",
+      "ObjectGroup"
     ]
   },
   {
