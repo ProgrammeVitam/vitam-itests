@@ -1,0 +1,78 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        {
+          "$in": {
+            "#operations": [
+              "Operation-Id"
+            ]
+          }
+        },
+        {
+          "$match": {
+            "Title": "monSIP"
+          }
+        },
+        {
+          "$match": {
+            "CreditLine": "Programme Vitam"
+          }
+        },
+        {
+          "$eq": {
+            "ReadingDuration": "1 heure 30 minutes"
+          }
+        },
+        {
+          "$match": {
+            "Segments.SegmentsTitle": "Chapitrage FR"
+          }
+        },
+        {
+          "$match": {
+            "Segments.SegmentsTitle": "Chapters EN"
+          }
+        },
+        {
+          "$match": {
+            "Segments.SegmentsDescription": "Chapitrage en français"
+          }
+        },
+        {
+          "$match": {
+            "Segments.Segment.SegmentTitle": "Introduction"
+          }
+        },
+        {
+          "$match": {
+            "Segments.Segment.SegmentTitle": "Opening"
+          }
+        },
+        {
+          "$match": {
+            "Segments.Segment.SegmentDescription": "Architecture et API"
+          }
+        },
+        {
+          "$eq": {
+            "Segments.Segment.StartTime": "00:02:30.500"
+          }
+        },
+        {
+          "$eq": {
+            "Segments.Segment.EndTime": "01:30:00"
+          }
+        },
+        {
+          "$eq": {
+            "Segments.Segment.ReadingDuration": "2 minutes 30"
+          }
+        }
+      ]
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}
