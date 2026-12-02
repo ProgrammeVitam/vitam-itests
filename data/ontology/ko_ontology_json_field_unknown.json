@@ -3739,6 +3739,18 @@
     ]
   },
   {
+    "Identifier": "ExtractionTarget",
+    "Description": "Mapping : preservationscenario-es-mapping.json",
+    "Type": "KEYWORD",
+    "TypeDetail": "STRING",
+    "StringSize": "MEDIUM",
+    "Origin": "INTERNAL",
+    "ShortName": "Destination des métadonnées extraites",
+    "Collections": [
+      "PreservationScenario"
+    ]
+  },
+  {
     "Identifier": "CheckParentId",
     "ApiField": "CheckParentId",
     "Description": "Déclaration d’un ou plusieurs cônes de positionnement des rattachements",
