@@ -140,6 +140,65 @@ Fonctionnalité: Export DIP
     Quand je télécharge le dip
     Alors le SIP et le DIP sont semblables
 
+  Scénario: Test export dip SEDA 2.4 OK avec les nouvelles métadonnées SEDA 2.4
+    Etant donné les données du jeu de test du SIP nommé data/SIP_OK/ZIP/OK_SIP_FULL_SEDA2.4.zip
+    Quand j'utilise la requête suivante
+"""
+{
+  "dataObjectVersionToExport" : {
+    "DataObjectVersions" : [ "BinaryMaster" ]
+  },
+  "exportType" : "MinimalArchiveDeliveryRequestReply",
+  "exportWithLogBookLFC" : false,
+  "dslRequest" : {
+    "$roots" : [ ],
+    "$query" : [ {
+      "$in" : {
+        "#operations" : [ "Operation-Id" ]
+      }
+    } ],
+    "$filter" : { },
+    "$projection" : { },
+    "$facets" : [ ]
+  },
+  "sedaVersion": "2.4"
+}
+"""
+    Quand j'exporte le DIP
+    Alors le statut final du journal des opérations est OK
+    Quand je télécharge le dip
+    Alors le dip utilise la version SEDA "2.4"
+    Alors le SIP et le DIP sont semblables
+
+  Scénario: Test export dip SEDA 2.3 OK avec les nouvelles métadonnées SEDA 2.4 (rétrocompatibilité)
+    Etant donné les données du jeu de test du SIP nommé data/SIP_OK/ZIP/OK_SIP_FULL_SEDA2.4.zip
+    Quand j'utilise la requête suivante
+"""
+{
+  "dataObjectVersionToExport" : {
+    "DataObjectVersions" : [ "BinaryMaster" ]
+  },
+  "exportType" : "MinimalArchiveDeliveryRequestReply",
+  "exportWithLogBookLFC" : false,
+  "dslRequest" : {
+    "$roots" : [ ],
+    "$query" : [ {
+      "$in" : {
+        "#operations" : [ "Operation-Id" ]
+      }
+    } ],
+    "$filter" : { },
+    "$projection" : { },
+    "$facets" : [ ]
+  },
+  "sedaVersion": "2.3"
+}
+"""
+    Quand j'exporte le DIP
+    Alors le statut final du journal des opérations est OK
+    Quand je télécharge le dip
+    Alors le dip utilise la version SEDA "2.3"
+
 
   Scénario: Test export dip SEDA 2.2 KO
     Etant donné les données du jeu de test du SIP nommé data/SIP_OK/ZIP/OK_SIP_FULL_SEDA2.2.zip

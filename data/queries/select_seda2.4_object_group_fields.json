@@ -25,8 +25,8 @@
                   }
                 },
                 {
-                  "$match": {
-                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatName": "QuickTime"
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatName": "QuickTime / MOV"
                   }
                 },
                 {
@@ -85,12 +85,12 @@
                   }
                 },
                 {
-                  "$match": {
+                  "$eq": {
                     "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.DisplayAspectRatio": "16:9"
                   }
                 },
                 {
-                  "$match": {
+                  "$eq": {
                     "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.FrameRate": "25"
                   }
                 },
@@ -130,12 +130,12 @@
                   }
                 },
                 {
-                  "$match": {
+                  "$eq": {
                     "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.SamplingRate": "48000"
                   }
                 },
                 {
-                  "$match": {
+                  "$eq": {
                     "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.StreamLanguage": "fra"
                   }
                 }
@@ -173,8 +173,8 @@
                   }
                 },
                 {
-                  "$match": {
-                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.Format.FormatName": "MP3"
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.Format.FormatName": "MP3 (MPEG audio layer 3)"
                   }
                 },
                 {
@@ -193,7 +193,7 @@
                   }
                 },
                 {
-                  "$match": {
+                  "$eq": {
                     "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.SamplingRate": "44100"
                   }
                 },
@@ -208,7 +208,7 @@
                   }
                 },
                 {
-                  "$match": {
+                  "$eq": {
                     "#qualifiers.versions.Metadata.Audio.AudioMetadata.AudioStream.StreamLanguage": "eng"
                   }
                 }

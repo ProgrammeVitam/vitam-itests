@@ -26,3 +26,16 @@ Fonctionnalité: Opérations de collecte de données pour construire un SIP cons
     Et je recherche les journaux d'opération
     Alors les metadonnées sont
       | evDetData        |     "{\n  \"EvDetailReq\" : \"SIP SEDA 2.4\",\n  \"EvDateTimeReq\" : \"2026-11-05T14:52:27\",\n  \"ArchivalAgreement\" : \"ArchivalAgreement0\",\n  \"ServiceLevel\" : null,\n  \"AcquisitionInformation\" : \"AcquisitionInformation0\",\n  \"LegalStatus\" : \"Private Archive\"\n}" |
+
+  Scénario: Import dans collect d'un SIP en SEDA 2.4, génération du SIP SEDA 2.4 puis versement
+    Quand j'initialise une transaction
+    Et que j'importe le sip suivant data/SIP_OK/ZIP/OK_SIP_FULL_SEDA2.4.zip
+    Et je recherche le journal des opérations
+    Alors le statut final du journal des opérations est OK
+    Quand je valide la transaction sans erreur
+    Alors je constate que la transaction passe au statut VALIDATED
+    Quand je télécharge le SIP de la transaction
+    Alors le manifest généré de la transaction contient la valeur fr:gouv:culture:archivesdefrance:seda:v2.4
+    Et le manifest généré de la transaction contient les valeurs <CreditLine>© Programme Vitam 2026</CreditLine>, <ReadingDuration>1 heure 30 minutes</ReadingDuration>, <SegmentsTitle>Chapitrage FR</SegmentsTitle>, <SegmentsTitle>Chapters EN</SegmentsTitle>, <StartTime>00:02:30.500</StartTime>, <ReadingDuration>2 minutes 30</ReadingDuration>, <VideoMetadata>
+    Quand j'envoie le SIP et je constate son statut SENT
+    Alors je constate que la transaction passe au statut ACK_OK

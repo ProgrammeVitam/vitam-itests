@@ -76,6 +76,9 @@ Fonctionnalité: SEDA 2.4
     Quand j'utilise le fichier de requête suivant data/queries/select_seda2.4_new_fields.json
     Et je recherche les unités archivistiques
     Alors le nombre de résultat est 1
+    Quand j'utilise le fichier de requête suivant data/queries/select_seda2.4_object_group_binary_master_fields.json
+    Et je recherche les groupes d'objets
+    Alors le nombre de résultat est 1
     Quand je receptionne l'ATR du versement d'un transfert
     Et je recherche le journal des opérations
     Alors le statut final du journal des opérations est OK
