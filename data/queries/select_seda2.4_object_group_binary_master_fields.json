@@ -1,0 +1,151 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        {
+          "$in": {
+            "#operations": [
+              "Operation-Id"
+            ]
+          }
+        },
+        {
+          "$subobject": {
+            "#qualifiers.versions": {
+              "$and": [
+                {
+                  "$eq": {
+                    "#qualifiers.versions.DataObjectVersion": "BinaryMaster_1"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatCode": "mov,mp4,m4a,3gp,3g2,mj2"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatName": "QuickTime / MOV"
+                  }
+                },
+                {
+                  "$match": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Format.FormatLongName": "QuickTime container"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Duration": "PT1H30M"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.BitRate": 2500000
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.StreamNumber": "0"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.ShortName": "Piste vidéo principale"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.Format.FormatCode": "h264"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.Duration": "PT1H30M"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.BitRateMode": "VBR"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.BitRate": 2300000
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.PixelWidth": 1920
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.PixelHeight": 1080
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.DisplayAspectRatio": "16:9"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.FrameRate": "25"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.ColorSpace": "YUV"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.BitDepth": 8
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.ScanType": "Progressive"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.CompressionMode": "Lossy"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.StreamNumber": "1"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.Format.FormatCode": "aac"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.Channels": 2
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.SamplingRate": "48000"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.AudioStream.StreamLanguage": "fra"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}

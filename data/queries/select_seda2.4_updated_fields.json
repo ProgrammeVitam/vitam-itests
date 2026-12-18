@@ -1,0 +1,20 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        { "$in": { "#operations": [ "Named-Operation-Id<IngestOperationId>" ] } },
+        { "$match": { "Title": "monSIP" } },
+        { "$eq": { "ReadingDuration": "2 heures" } },
+        { "$match": { "CreditLine": "Programme Vitam 2027" } },
+        { "$match": { "Segments.SegmentsTitle": "Chapitrage mis à jour" } },
+        { "$eq": { "Segments.Segment.SegmentTitle": "Conclusion" } },
+        { "$eq": { "Segments.Segment.StartTime": "01:55:00" } },
+        { "$eq": { "Segments.Segment.EndTime": "02:00:00" } },
+        { "$eq": { "Segments.Segment.ReadingDuration": "5 minutes" } }
+      ]
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}
