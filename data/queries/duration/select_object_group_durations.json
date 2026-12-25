@@ -1,0 +1,62 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        {
+          "$in": {
+            "#operations": [
+              "Named-Operation-Id<IngestOperationId>"
+            ]
+          }
+        },
+        {
+          "$subobject": {
+            "#qualifiers.versions": {
+              "$and": [
+                {
+                  "$eq": {
+                    "#qualifiers.versions.DataObjectVersion": "BinaryMaster_1"
+                  }
+                },
+                {
+                  "$eq": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Duration": "PT1H30M"
+                  }
+                },
+                {
+                  "$gt": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.VideoStream.Duration": "PT9M"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "$subobject": {
+            "#qualifiers.versions": {
+              "$and": [
+                {
+                  "$eq": {
+                    "#qualifiers.versions.DataObjectVersion": "Dissemination_1"
+                  }
+                },
+                {
+                  "$range": {
+                    "#qualifiers.versions.Metadata.Audio.AudioMetadata.ContainerInfo.Duration": {
+                      "$gte": "PT2700S",
+                      "$lt": "PT1H"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}

@@ -1,0 +1,33 @@
+{
+  "dslRequest": {
+    "$roots": [],
+    "$query": [
+      {
+        "$and": [
+          {
+            "$in": {
+              "#operations": [
+                "Named-Operation-Id<IngestOperationId>"
+              ]
+            }
+          },
+          {
+            "$match": {
+              "Title": "monSIP"
+            }
+          }
+        ]
+      }
+    ],
+    "$threshold": 10000
+  },
+  "ruleActions": {
+    "add": [],
+    "update": [],
+    "delete": [],
+    "addOrUpdateMetadata": {
+      "ArchiveUnitProfile": "AUP_TNR_DURATION"
+    },
+    "deleteMetadata": {}
+  }
+}

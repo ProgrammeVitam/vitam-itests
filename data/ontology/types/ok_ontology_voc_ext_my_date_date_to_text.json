@@ -1091,7 +1091,7 @@
     "TypeDetail": "STRING",
     "StringSize": "MEDIUM",
     "Origin": "INTERNAL",
-    "ShortName": "Mention conseillée",
+    "ShortName": "Mention de droit d'auteur",
     "Collections": [
       "Unit"
     ]
@@ -1230,9 +1230,8 @@
     "Identifier": "Duration",
     "SedaField": "Duration",
     "Description": "Mapping : og-es-mapping.json. Durée d'un conteneur ou d'un flux audiovisuel, au format xsd:duration (SEDA 2.4)",
-    "Type": "KEYWORD",
-    "TypeDetail": "STRING",
-    "StringSize": "SHORT",
+    "Type": "DURATION",
+    "TypeDetail": "DURATION",
     "Origin": "INTERNAL",
     "ShortName": "Durée",
     "Collections": [
@@ -1372,7 +1371,7 @@
     "TypeDetail": "STRING",
     "StringSize": "SHORT",
     "Origin": "INTERNAL",
-    "ShortName": "Ratio d'aspect d'affichage",
+    "ShortName": "Rapport d'aspect des pixels",
     "Collections": [
       "ObjectGroup"
     ]

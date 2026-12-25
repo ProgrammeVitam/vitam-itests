@@ -36,6 +36,6 @@ Fonctionnalité: Opérations de collecte de données pour construire un SIP cons
     Alors je constate que la transaction passe au statut VALIDATED
     Quand je télécharge le SIP de la transaction
     Alors le manifest généré de la transaction contient la valeur fr:gouv:culture:archivesdefrance:seda:v2.4
-    Et le manifest généré de la transaction contient les valeurs <CreditLine>© Programme Vitam 2026</CreditLine>, <ReadingDuration>1 heure 30 minutes</ReadingDuration>, <SegmentsTitle>Chapitrage FR</SegmentsTitle>, <SegmentsTitle>Chapters EN</SegmentsTitle>, <StartTime>00:02:30.500</StartTime>, <ReadingDuration>2 minutes 30</ReadingDuration>, <VideoMetadata>
+    Et le manifest généré de la transaction contient les valeurs <CreditLine>© Programme Vitam 2026</CreditLine>, <ReadingDuration>1 heure 30 minutes</ReadingDuration>, <SegmentsTitle>Chapitrage FR</SegmentsTitle>, <SegmentsTitle>Chapters EN</SegmentsTitle>, <StartTime>00:02:30.500</StartTime>, <ReadingDuration>2 minutes 30</ReadingDuration>, <VideoMetadata>, <Duration>PT1H30M</Duration>, <Duration>PT45M</Duration>
     Quand j'envoie le SIP et je constate son statut SENT
     Alors je constate que la transaction passe au statut ACK_OK

@@ -120,6 +120,115 @@ Fonctionnalité: Import et mise à jour de vocabulaire externe dans l'ontologie
     Et le champ 'outMessg' de l'évenement final est : Succès du processus d'import de l'ontologie
 
 
+  Scénario: recherche ontology de type DURATION
+    Etant donné un fichier ontologie nommé data/ontology/vitam_ontology.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/ok_ontology_voc_ext_all_types.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Quand je recherche le vocabulaire intitulé Duration
+    Alors le type du vocabulaire est DURATION
+    Et le type détaillé du vocabulaire est DURATION
+    Et la taille de la chaîne de caractère du vocabulaire est indéfinie
+    Quand je recherche le vocabulaire intitulé MyDuration
+    Alors le type du vocabulaire est DURATION
+    Et le type détaillé du vocabulaire est DURATION
+    Et la taille de la chaîne de caractère du vocabulaire est indéfinie
+
+
+  Scénario: recherche ontology my_duration_duration_to_keyword
+    Etant donné un fichier ontologie nommé data/ontology/vitam_ontology.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/ok_ontology_voc_ext_all_types.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/types/ok_ontology_voc_ext_my_duration_duration_to_keyword.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Et le champ 'outMessg' de l'évenement final est : Succès du processus d'import de l'ontologie
+    Quand je recherche le vocabulaire intitulé MyDuration
+    Alors le type du vocabulaire est KEYWORD
+    Et le type détaillé du vocabulaire est STRING
+    Et la taille de la chaîne de caractère du vocabulaire est MEDIUM
+
+
+  Scénario: recherche ontology my_duration_duration_to_text
+    Etant donné un fichier ontologie nommé data/ontology/vitam_ontology.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/ok_ontology_voc_ext_all_types.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/types/ok_ontology_voc_ext_my_duration_duration_to_text.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Et le champ 'outMessg' de l'évenement final est : Succès du processus d'import de l'ontologie
+    Quand je recherche le vocabulaire intitulé MyDuration
+    Alors le type du vocabulaire est TEXT
+    Et le type détaillé du vocabulaire est STRING
+    Et la taille de la chaîne de caractère du vocabulaire est MEDIUM
+
+
+  Scénario: recherche ko ontology duration_to_others
+    Etant donné un fichier ontologie nommé data/ontology/vitam_ontology.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/ok_ontology_voc_ext_all_types.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_duration_duration_to_date.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyDuration: Change of type from DURATION to DATE is not possible
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_duration_duration_to_long.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyDuration: Change of type from DURATION to LONG is not possible
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_duration_duration_to_double.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyDuration: Change of type from DURATION to DOUBLE is not possible
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_duration_duration_to_boolean.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyDuration: Change of type from DURATION to BOOLEAN is not possible
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_duration_duration_to_geo_point.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyDuration: Change of type from DURATION to GEO_POINT is not possible
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_duration_duration_to_enum.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyDuration: Change of type from DURATION to ENUM is not possible
+
+
+  Scénario: recherche ko ontology others_to_duration
+    Etant donné un fichier ontologie nommé data/ontology/vitam_ontology.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/ok_ontology_voc_ext_all_types.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est OK
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_text_text_to_duration.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyText: Change of type from TEXT to DURATION is not possible
+    Etant donné un fichier ontologie nommé data/ontology/types/ko_ontology_voc_ext_my_keyword_keyword_to_duration.json
+    Quand j'importe l'ontologie
+    Et le statut final du journal des opérations est KO
+    Et le champ 'outMessg' de l'évenement final est : Échec du processus d'import de l'ontologie
+    Et le champ 'evDetData' de l'évenement final est : ontologyCheck" : "MyKeyword: Change of type from KEYWORD to DURATION is not possible
+
+
   Scénario: recherche ko ontology my_keyword_to_others
     Etant donné un fichier ontologie nommé data/ontology/vitam_ontology.json
     Quand j'importe l'ontologie
@@ -454,6 +563,10 @@ Fonctionnalité: Import et mise à jour de vocabulaire externe dans l'ontologie
     Quand je recherche le vocabulaire intitulé MyDate
       Alors le type du vocabulaire est DATE
       Et le type détaillé du vocabulaire est DATETIME
+      Et la taille de la chaîne de caractère du vocabulaire est indéfinie
+    Quand je recherche le vocabulaire intitulé MyDuration
+      Alors le type du vocabulaire est DURATION
+      Et le type détaillé du vocabulaire est DURATION
       Et la taille de la chaîne de caractère du vocabulaire est indéfinie
     Quand je recherche le vocabulaire intitulé MyBoolean
       Alors le type du vocabulaire est BOOLEAN

@@ -1,0 +1,9 @@
+[
+  {
+    "Identifier": "AUP_TNR_DURATION",
+    "Name": "AUP_TNR_DURATION",
+    "Description": "Document type imposant une durée comparable (format duration-vitam)",
+    "Status": "ACTIVE",
+    "ControlSchema": "{\"$schema\": \"http://vitam-json-schema.org/draft-04/schema#\", \"id\": \"http://example.com/root.json\", \"type\": \"object\", \"additionalProperties\": true, \"properties\": {\"ReadingDuration\": {\"type\": \"string\", \"format\": \"duration-vitam\"}}}"
+  }
+]

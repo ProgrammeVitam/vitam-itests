@@ -1,0 +1,12 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "OPERATOR": {
+        "MyDuration": VALUE
+      }
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}
