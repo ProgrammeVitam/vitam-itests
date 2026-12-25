@@ -1,0 +1,34 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        {
+          "$in": {
+            "#operations": [
+              "Operation-Id"
+            ]
+          }
+        },
+        {
+          "$subobject": {
+            "#qualifiers.versions": {
+              "$and": [
+                {
+                  "$exists": "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Duration"
+                },
+                {
+                  "OPERATOR": {
+                    "#qualifiers.versions.Metadata.Video.VideoMetadata.ContainerInfo.Duration": VALUE
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}

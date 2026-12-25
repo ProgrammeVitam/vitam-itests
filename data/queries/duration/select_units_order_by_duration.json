@@ -1,0 +1,25 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        {
+          "$in": {
+            "#operations": [
+              "Named-Operation-Id<IngestOperationId>"
+            ]
+          }
+        },
+        {
+          "$exists": "MyDuration"
+        }
+      ]
+    }
+  ],
+  "$filter": {
+    "$orderby": {
+      "MyDuration": ORDER
+    }
+  },
+  "$projection": {}
+}

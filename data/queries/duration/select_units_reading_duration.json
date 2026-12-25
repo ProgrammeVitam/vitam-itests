@@ -1,0 +1,28 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$and": [
+        {
+          "$in": {
+            "#operations": [
+              "Named-Operation-Id<IngestOperationId>"
+            ]
+          }
+        },
+        {
+          "$eq": {
+            "ArchiveUnitProfile": "AUP_TNR_DURATION"
+          }
+        },
+        {
+          "$eq": {
+            "ReadingDuration": "PT2H"
+          }
+        }
+      ]
+    }
+  ],
+  "$filter": {},
+  "$projection": {}
+}

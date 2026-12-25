@@ -1,0 +1,29 @@
+{
+  "$roots": [],
+  "$query": [
+    {
+      "$in": {
+        "#operations": [
+          "Named-Operation-Id<IngestOperationId>"
+        ]
+      }
+    }
+  ],
+  "$filter": {},
+  "$projection": {},
+  "$facets": [
+    {
+      "$name": "facet_duration",
+      "$date_range": {
+        "$field": "MyDuration",
+        "$format": "yyyy",
+        "$ranges": [
+          {
+            "$from": "2000",
+            "$to": "2020"
+          }
+        ]
+      }
+    }
+  ]
+}
